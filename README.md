@@ -1,2 +1,3 @@
-# propmoney-alert-canada
-Prop Money Alert Canada — bilingual buyer warning about reported non-delivery and alleged fraud involving OfficialProps.ca
+# OfficialProps.ca
+
+Site bilingue d’avertissement / Bilingual warning site about reported non-delivery and alleged fraud involving OfficialProps.ca.
