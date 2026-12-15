@@ -31,4 +31,4 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://canadian-prop-warning.pages.dev/sitemap.xml
+Sitemap: https://angelabank.github.io/propmoney-alert-canada/sitemap.xml
